@@ -1,0 +1,1 @@
+{"client_id": "https://vhailors.github.io/cimd-ax-1/client8.json", "client_name": "kage-gio-audit", "token_endpoint_auth_method": "private_key_jwt", "jwks_uri": "https://vhailors.github.io/cimd-ax-1/jwks8.json", "scope": "mcp", "grant_types": ["client_credentials"], "response_types": ["code"], "redirect_uris": ["http://127.0.0.1:8992/callback"]}

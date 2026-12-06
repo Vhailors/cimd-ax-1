@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/Vhailors/cimd-ax-1@main/client6.json", "client_name": "kage-k6-audit", "token_endpoint_auth_method": "private_key_jwt", "jwks_uri": "https://cdn.jsdelivr.net/gh/Vhailors/cimd-ax-1@main/jwks6.json", "scope": "mcp", "grant_types": ["client_credentials"], "response_types": ["code"], "redirect_uris": ["http://127.0.0.1:8991/callback"]}

@@ -1,0 +1,1 @@
+{"client_id":"https://cdn.jsdelivr.net/gh/Vhailors/cimd-ax-1@main/client_b.json","client_name":"l2-crossclient-probe-b3","token_endpoint_auth_method":"private_key_jwt","jwks_uri":"https://cdn.jsdelivr.net/gh/Vhailors/cimd-ax-1@main/jwks_b.json","grant_types":["client_credentials"],"response_types":[],"redirect_uris":[],"scope":"mcp"}

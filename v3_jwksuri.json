@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/Vhailors/cimd-ax-1@main/v3_jwksuri.json", "client_name": "Authz Validation Client", "token_endpoint_auth_method": "private_key_jwt", "grant_types": ["client_credentials"], "response_types": [], "jwks_uri": "https://cdn.jsdelivr.net/gh/Vhailors/cimd-ax-1@main/jwks3.json"}

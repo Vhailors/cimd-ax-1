@@ -1,0 +1,1 @@
+{"client_id": "https://collect-roles-opens-busy.trycloudflare.com/oauth-client.json", "client_name": "Authz Validation Client", "token_endpoint_auth_method": "private_key_jwt", "grant_types": ["client_credentials"], "response_types": [], "scope": "mcp", "jwks_uri": "https://collect-roles-opens-busy.trycloudflare.com/jwks.json"}
